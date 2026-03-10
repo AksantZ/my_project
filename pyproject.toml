@@ -1,0 +1,14 @@
+[project]
+name = "coffee-shop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.1",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.13.1",
+    "pyjwt>=2.11.0",
+    "sqlalchemy[aiosqlite]>=2.0.48",
+    "uvicorn[standard]>=0.41.0",
+]
